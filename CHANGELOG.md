@@ -1,6 +1,11 @@
 # Changelog
 
-## 3.2.0 (unreleased)
+## 3.2.1 (2026-12-15)
+
+- Make onboarding scroll on short screens so the Create identity button remains reachable.
+- Keep Bash scripts in LF format so Windows checkouts can run them in WSL.
+
+## 3.2.0 (2026-09-05)
 
 ### Fixed
 - Every screen except the conversation list rendered blank in 3.0/3.1
