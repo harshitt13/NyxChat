@@ -9,6 +9,7 @@ analyzer:
     - build/**
     - .dart_tool/**
     - "**/*.g.dart"
+    - android/**
   errors:
     # Treat these as errors so CI fails on them.
     unused_import: error
